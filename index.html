@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>diStreaming - Your Gateway to Every Epic Trailer</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #121212;
+      color: white;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Header / Hero */
+    .hero {
+      height: 70vh;
+      background-image: url('image.png');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 1rem;
+      position: relative;
+    }
+
+    .navbar {
+      position: absolute;
+      top: 1.5rem;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1.5rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+
+    .btn {
+      background-color: #ffcc00;
+      color: #121212;
+      font-weight: bold;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 0.375rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #e6b800;
+    }
+
+    .hero h1 {
+      font-size: 2.25rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      margin-top: 5rem;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .hero p {
+      font-size: 1.125rem;
+      margin-bottom: 1.5rem;
+      max-width: 42rem;
+    }
+
+    /* Features Section */
+    .features {
+      padding: 4rem 1rem;
+      background-color: #121212;
+    }
+
+    .features-container {
+      max-width: 72rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .features-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .features-container {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .feature-card {
+      background-color: #1e1e1e;
+      padding: 1.5rem;
+      border-radius: 0.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .feature-card span {
+      font-size: 2.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .feature-card h3 {
+      font-weight: bold;
+      font-size: 1.125rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature-card p {
+      color: #a0aec0;
+      font-size: 0.875rem;
+    }
+
+    /* Promo Section */
+    .promo {
+      background-color: #ffcc00;
+      color: #121212;
+      padding: 4rem 1rem;
+    }
+
+    .promo-container {
+      max-width: 72rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .promo-container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .promo-content h2 {
+      font-size: 2.25rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    .promo-content p {
+      margin-bottom: 1.5rem;
+    }
+
+    .promo img {
+      border-radius: 0.375rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      max-width: 100%;
+      height: auto;
+    }
+
+    .btn-dark {
+      background-color: #121212;
+      color: #ffcc00;
+      font-weight: bold;
+      padding: 0.5rem 1.5rem;
+      border: none;
+      border-radius: 0.375rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-dark:hover {
+      background-color: #2d2d2d;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #1e1e1e;
+      color: #a0aec0;
+      font-size: 0.875rem;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 639px) {
+      .hero h1 {
+        font-size: 1.875rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header class="hero">
+    <div class="navbar">
+      <div class="logo">diStreaming</div>
+      <button class="btn">Login</button>
+    </div>
+
+    <h1>Your Gateway to Every Epic Trailer</h1>
+    <p>Stream upcoming movie previews, save your favorites, and never miss a premiere again.</p>
+    <button class="btn">Start Watching</button>
+  </header>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="features-container">
+      <div class="feature-card">
+        <span>🎬</span>
+        <h3>Worldwide Trailers</h3>
+        <p>Access trailers from around the globe.</p>
+      </div>
+      <div class="feature-card">
+        <span>📚</span>
+        <h3>Thousands of Titles</h3>
+        <p>Explore a vast library of movie previews.</p>
+      </div>
+      <div class="feature-card">
+        <span>💰</span>
+        <h3>Always 100% Free</h3>
+        <p>No subscription or payment required.</p>
+      </div>
+      <div class="feature-card">
+        <span>📱</span>
+        <h3>Device Friendly</h3>
+        <p>Watch on any device, anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Section -->
+  <section class="promo">
+    <div class="promo-container">
+      <div class="promo-content">
+        <h2>What's new on diStreaming</h2>
+        <p>See your favorite returning series or discover something new. We’ve got trailers for every genre, from drama to sci-fi to horror and more.</p>
+        <button class="btn-dark">Discover New Titles</button>
+      </div>
+      <div>
+        <img src="group(1).png" alt="Movie Posters">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    &copy; 2023 diStreaming. All rights reserved.
+  </footer>
+
+</body>
+</html>
